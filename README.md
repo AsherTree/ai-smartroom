@@ -57,7 +57,7 @@ mvn spring-boot:run
 新开一个终端窗口进入前端目录，安装依赖并启动 Vue 3 本地开发服务器：
 
 ```bash
-cd ai-code-helper-frontend
+cd ai-smartroom-frontend
 npm install
 npm run dev
 ```
